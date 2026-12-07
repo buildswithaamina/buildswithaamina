@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Aamina 👋
 ### Data & Business Intelligence Analyst | Turning Raw Data into Actionable Business Decisions
 
 I’m an analytical problem-solver passionate about cleaning messy datasets, uncovering trends, and building interactive dashboards that drive smarter business decisions. Combining technical skills in **SQL, Python, and BI tools** with a strong business mindset, I focus on translating complex numbers into clear, visual stories.
@@ -58,4 +58,4 @@ I’m an analytical problem-solver passionate about cleaning messy datasets, unc
 ### 📫 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/aamina-s-10a03a1b8)
 [![Tableau Public](https://img.shields.io/badge/Portfolio_%2F_Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/your-profile)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amnasiyal887@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](amnasiyal887@gmail.com)
