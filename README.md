@@ -1,41 +1,61 @@
-# AI Automation & Solutions Engineer
+# Hi there, I'm [Your Name] 👋
+### Data & Business Intelligence Analyst | Turning Raw Data into Actionable Business Decisions
 
-### Building practical AI systems for real business problems.
+I’m an analytical problem-solver passionate about cleaning messy datasets, uncovering trends, and building interactive dashboards that drive smarter business decisions. Combining technical skills in **SQL, Python, and BI tools** with a strong business mindset, I focus on translating complex numbers into clear, visual stories.
 
-I design AI-powered workflows, automation systems, and custom applications that help SMEs improve efficiency and streamline business operations.
+---
 
-**Areas of focus**
-- AI-powered business process automation
-- Intelligent sales and lead qualification systems
-- Custom LLM-powered business applications
-- API integrations and workflow orchestration
-- AI agents with human oversight
+### 🛠️ Tech Stack & Analytics Toolkit
 
-**Technology stack**
+**Business Intelligence & Visualization**  
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-Python | n8n | Gemini | REST APIs | SQL | Git
+**Databases & Querying**  
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=databricks&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## Featured Projects
+**Programming & Data Analysis**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**⚡PitchStratum — AI Sales Prospect Qualifier**
+**Workflow & Version Control**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-An AI-powered application that analyzes inbound prospects, matches their business needs with a service catalog, and generates personalized sales pitches, objections, and discovery questions.
+---
 
-**⚡Utility Bill Decoder**
+### 📊 Featured Analytics Projects
 
-An AI-powered assistant that reads complex electricity bills (K-Electric, LESCO, IESCO), extracts detailed billing data into structured JSON, and acts as a customer support agent to answer user questions in plain English.
-Try it yourself: https://github.com/buildswithaamina/utility-bill-decoder
+#### 1. [E-Commerce Sales & Revenue Performance Dashboard](link-to-repo)
+* **Tools:** Power BI, SQL, Excel (Power Query)
+* **Business Question:** Which product categories and regions are driving profit margins, and where is revenue leaking?
+* **Key Outcome:** Built a dynamic KPI dashboard tracking YoY growth, customer acquisition trends, and regional profitability—identifying a **14% margin drop** in underperforming SKUs.
+* 🔗 [View Interactive Dashboard](link-to-live-dashboard)
 
-**⚡AI Document Processing Workflow**
+#### 2. [Customer Churn & Retention Analysis](link-to-repo)
+* **Tools:** Python (Pandas, Seaborn), SQL
+* **Business Question:** What behavioral factors predict whether a subscription customer will churn within 90 days?
+* **Key Outcome:** Queried and cleaned 10,000+ customer records, engineered engagement features, and segmented high-risk cohorts to recommend targeted retention offers.
 
-A system for extracting, validating, and routing information from business documents.
+#### 3. [Automated Financial & Operational Expense Tracker](link-to-repo)
+* **Tools:** Excel (Pivot Tables, XLOOKUP, Power Query), Tableau
+* **Business Question:** How can monthly department spending be audited faster for budget variances?
+* **Key Outcome:** Standardized multi-sheet expense logs into an automated data model, reducing manual reporting time and flagging recurring budget overruns.
 
-**⚡AI Customer Support Assistant**
+---
 
-A knowledge-grounded assistant that helps answer customer questions and escalates uncertain cases to a human.
+### 🌱 What I'm Currently Focused On
+- 🔭 Building end-to-end BI projects combining **SQL data modeling** with **DAX & Power BI**
+- 📚 Deepening my skills in **ETL workflows, A/B testing, and data storytelling**
+- 🤝 Open to **Data Analyst, BI Analyst, and Business Analytics** roles or internships
 
-## Engineering Approach
+---
 
-I focus on maintainable integrations, secure handling of business data, error recovery, and measurable business outcomes.
-
-**Open to AI automation and custom AI development projects.**
+### 📫 Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/aamina-s-10a03a1b8)
+[![Tableau Public](https://img.shields.io/badge/Portfolio_%2F_Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/your-profile)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amnasiyal887@gmail.com)
