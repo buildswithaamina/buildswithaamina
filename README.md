@@ -1,7 +1,7 @@
 # Hi there, I'm Aamina 👋
 ### Data & Business Intelligence Analyst | Turning Raw Data into Actionable Business Decisions
 
-I’m an analytical problem-solver passionate about cleaning messy datasets, uncovering trends, and building interactive dashboards that drive smarter business decisions. Combining technical skills in **SQL, Python, and BI tools** with a strong business mindset, I focus on translating complex numbers into clear, visual stories.
+I’m an analytical problem-solver passionate about cleaning messy datasets, uncovering trends, and building interactive dashboards that drive smarter business decisions. Combining technical skills in **Excel, SQL, Python, and BI tools** with a strong business mindset, I focus on translating complex numbers into clear, visual stories.
 
 ---
 
@@ -30,11 +30,10 @@ I’m an analytical problem-solver passionate about cleaning messy datasets, unc
 
 ### 📊 Featured Analytics Projects
 
-#### 1. [E-Commerce Sales & Revenue Performance Dashboard](link-to-repo)
-* **Tools:** Power BI, SQL, Excel (Power Query)
-* **Business Question:** Which product categories and regions are driving profit margins, and where is revenue leaking?
-* **Key Outcome:** Built a dynamic KPI dashboard tracking YoY growth, customer acquisition trends, and regional profitability—identifying a **14% margin drop** in underperforming SKUs.
-* 🔗 [View Interactive Dashboard](link-to-live-dashboard)
+#### 1. [Healthcare Insights Dashboard using Power BI](https://github.com/buildswithaamina/Healthcare_Analysis_Dashboard_PowerBI)
+* **Tools:** Power BI, Excel 
+* **Business Question:** How can the hospital optimize treatment costs while maintaining or improving patient recovery outcomes across different age groups and treatment types?
+* **Key Outcome:** Built an interactive Power BI dashboard analyzing 1,000 patients across 5 hospitals—identifying lower-cost alternatives like counseling and physical therapy that achieve high recovery ratings compared to surgery, alongside age-specific care and peak-admission staffing recommendations.
 
 #### 2. [Customer Churn & Retention Analysis](link-to-repo)
 * **Tools:** Python (Pandas, Seaborn), SQL
@@ -57,5 +56,4 @@ I’m an analytical problem-solver passionate about cleaning messy datasets, unc
 
 ### 📫 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aamina-s-10a03a1b8)
-[![Tableau Public](https://img.shields.io/badge/Portfolio_%2F_Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/your-profile)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amnasiyal887@gmail.com)
